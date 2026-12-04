@@ -161,7 +161,7 @@ class Bot:
         self.apply_pending(asset, line)
         st.update(close)
 
-        # --- portfolio drawdown guard: fires on a FRESH 2% drop from the
+        # --- portfolio drawdown guard: fires on a FRESH 3% drop from the
         # trailing peak, then resets the peak so it cannot lock the bot out
         # forever (equity in BTC can never climb back above an old peak). ---
         e = self.equity()
